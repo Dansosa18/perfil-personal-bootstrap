@@ -16,7 +16,39 @@
 </head>
 <body>
 
-  <!-- Aquí irán todas las secciones -->
+<!-- ===== NAVBAR ===== -->
+<header>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#inicio">Victor Sosa</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#navbarNav" aria-controls="navbarNav"
+              aria-expanded="false" aria-label="Abrir menú de navegación">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#biografia">Biografía</a></li>
+          <li class="nav-item"><a class="nav-link" href="#habilidades">Habilidades</a></li>
+          <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#vision">Visión Profesional</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== PRESENTACIÓN PRINCIPAL ===== -->
+  <section id="inicio" class="container text-center py-5">
+    <img src="img/Perfil.png" alt="Foto de perfil de Victor Daniel Sosa Lopez"
+         class="rounded-circle shadow mb-3 profile-img">
+    <h1 class="fw-bold">Victor Daniel Sosa López</h1>
+    <p class="lead">Estudiante en proceso de convertirse en Ingeniero en Sistemas</p>
+  </section>
+</header>
 
   <!-- Bootstrap JS Bundle (incluye Popper, necesario para el navbar responsive) -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
