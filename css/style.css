@@ -49,3 +49,9 @@ section, footer {
     padding-bottom: 3rem;
   }
 }
+/* ===== Card de pasatiempos (iconos en vez de imagen) ===== */
+.hobbies-icons {
+  height: 200px;
+  background: linear-gradient(135deg, #4dabf7, #1a1a2e);
+  color: #ffffff;
+}
