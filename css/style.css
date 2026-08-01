@@ -3,3 +3,18 @@
   height: 150px;
   object-fit: cover;
 }
+/* ===== Footer ===== */
+.footer-custom {
+  background: linear-gradient(135deg, #1a1a2e, #16213e);
+}
+
+.social-icon {
+  display: inline-block;
+  color: #f8f9fa;
+  transition: transform 0.25s ease, color 0.25s ease;
+}
+
+.social-icon:hover {
+  transform: translateY(-5px) scale(1.15);
+  color: #4dabf7;
+}
