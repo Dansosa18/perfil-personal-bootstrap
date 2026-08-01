@@ -1,7 +1,24 @@
+/* ===== Foto de perfil ===== */
 .profile-img {
   width: 150px;
   height: 150px;
   object-fit: cover;
+}
+
+/* Tablet en adelante */
+@media (min-width: 768px) {
+  .profile-img {
+    width: 200px;
+    height: 200px;
+  }
+}
+
+/* Escritorio */
+@media (min-width: 1280px) {
+  .profile-img {
+    width: 240px;
+    height: 240px;
+  }
 }
 /* ===== Footer ===== */
 .footer-custom {
@@ -17,4 +34,18 @@
 .social-icon:hover {
   transform: translateY(-5px) scale(1.15);
   color: #4dabf7;
+}
+
+/* ===== Espaciado de secciones ===== */
+section, footer {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+/* Reducir un poco en pantallas grandes para que no se sienta tan vacío */
+@media (min-width: 1280px) {
+  section, footer {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
 }
